@@ -1,0 +1,9 @@
+out/
+target/
+.idea/
+.vscode/
+*.class
+*.iml
+# files created when the app runs
+notes.tsv
+knowledge_export.md
